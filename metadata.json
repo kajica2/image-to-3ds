@@ -1,0 +1,6 @@
+{
+  "name": "LithoGen: Image to 3D Relief",
+  "description": "Convert 2D images into 3D printable STL lithophanes and relief models with real-time preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
